@@ -1,0 +1,58 @@
+.carousel-arrows {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.carousel-arrow {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background-color: white;
+  border: 1px solid #dddddd;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  padding: 0;
+  transition: all 0.2s ease;
+  position: relative;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.08);
+}
+
+.carousel-arrow:hover:not(:disabled) {
+  transform: scale(1.05);
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.12);
+  border-color: #b5b5b5;
+}
+
+.carousel-arrow:disabled {
+  opacity: 0.3;
+  cursor: not-allowed;
+  transform: none;
+  box-shadow: none;
+}
+
+.carousel-arrow svg {
+  width: 10px;
+  height: 10px;
+  fill: #222222;
+  transition: fill 0.2s ease;
+}
+
+/* Hide scrollbar for the carousel */
+.scroll-row {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.scroll-row::-webkit-scrollbar {
+  display: none;
+}
+
+/* Hide on mobile */
+@media (max-width: 768px) {
+  .carousel-arrows {
+    display: none;
+  }
+}
